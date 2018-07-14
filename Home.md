@@ -8,4 +8,5 @@ gpg4usb-0.3.3-2.zip       24.4MB    67290eb275d8b22b2fb9aa0b3950afa046fe7129
 
 
 官方下载地址https://www.gpg4usb.org/gpg4usb-0.3.3-2.zip
+
 github转运下载地址https://github.com/kamyuenlau/gpg4usb_download/blob/master/gpg4usb-0.3.3-2.zip?raw=true
